@@ -12,13 +12,15 @@ Goose3D combines calibrated depth observations, fits a closed surface to each pa
 
 ## Demo
 
-[![Rotating reconstruction of goose 186 showing four-view fusion, surface completion, inward erosion and weight estimation.](workflow.gif)](workflow.mp4)
+[![Four views accumulate in a fixed frame. A separate panel shows the outer contour after neural surface completion.](workflow.gif)](workflow.mp4)
 
-**[Download the 15-second video · MP4 · 720p](https://raw.githubusercontent.com/lifeixiangabc-spec/Goose3D-RGBD/main/workflow.mp4)**
+**[Download the 23-second video · MP4 · 720p](https://raw.githubusercontent.com/lifeixiangabc-spec/Goose3D-RGBD/main/workflow.mp4)**
 
-The illustrations and animation show **one real capture of goose 186**. The camera rotates around the reconstruction. All stages use the same pose.
+The illustrations and animation show **one real capture of goose 186**. The first eight seconds add cameras 38 (teal), D7 (orange), 49 (blue) and RF (violet) one at a time. All four views were recorded simultaneously. Their points are back-projected with the afternoon FACE calibration and shown in one fixed, body-aligned frame. Only the visibility of each cloud changes during the overlay.
 
-- **Color points** show the fused observations. To keep the silhouette legible, the rendering hides isolated points more than 15 mm from the mesh vertices.
+After all four views appear, the right panel shows the **outer contour of the completed Neural SDF V2 mesh** from the same capture. It traces the exterior loop where the mesh intersects the torso plane at X = 0. The two axes use the same millimetre scale. This closed contour illustrates surface completion. To inspect alignment, follow the colored observations in the left panel before they return to RGB.
+
+- **Color points** show the fused observations. In the overview and the rotating sequence after the overlay, the rendering hides points more than 15 mm from the mesh vertices.
 - **Orange on the blue mesh** highlights regions where the interpolated distance from mesh vertices to the nearest raw masked point exceeds 10 mm. The batch solver uses its own 5 mm criterion on downsampled surface points to compute the fill fraction.
 - **The cutaway** shows a central section through a voxelized mesh. Successive bands represent inward distances of 5, 10, 20, 35 and 50 mm. Gold marks the deepest core shown.
 
