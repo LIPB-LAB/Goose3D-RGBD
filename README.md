@@ -14,7 +14,7 @@ Goose3D combines calibrated depth observations, fits a closed surface to each pa
 
 [![Four views accumulate in a fixed frame. A separate panel shows the outer contour after neural surface completion.](workflow.gif)](workflow.mp4)
 
-**[Download the 23-second video · MP4 · 720p](https://raw.githubusercontent.com/lifeixiangabc-spec/Goose3D-RGBD/main/workflow.mp4)**
+**[Download the 23-second video · MP4 · 720p](https://raw.githubusercontent.com/lifeixiangabc-spec/Goose3D-RGBD/main/workflow（2).mp4)**
 
 The illustrations and animation show **one real capture of goose 186**. The first eight seconds add cameras 38 (teal), D7 (orange), 49 (blue) and RF (violet) one at a time. All four views were recorded simultaneously. Their points are back-projected with the afternoon FACE calibration and shown in one fixed, body-aligned frame. Only the visibility of each cloud changes during the overlay.
 
