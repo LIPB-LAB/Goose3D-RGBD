@@ -1,4 +1,5 @@
-# Goose3D-RGBD
+# Goose3D-RGBD 
+# WEAT ANHUI UNIVERSITY
 
 **Calibrated multiview RGB-D reconstruction with neural surface completion for live-weight estimation of unrestrained geese**
 
