@@ -1,6 +1,6 @@
+ # WEAT ANHUI UNIVERSITY
+ 
 # Goose3D-RGBD 
-# WEAT ANHUI UNIVERSITY
-
 **Calibrated multiview RGB-D reconstruction with neural surface completion for live-weight estimation of unrestrained geese**
 
 [Demo](#demo) · [Results](#results) · [Methods](#methods) · [Reproduce the analysis](#reproduce-the-analysis) · [Run individual stages](#run-individual-stages) · [Data and citation](#data-and-citation)
