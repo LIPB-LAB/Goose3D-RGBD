@@ -4,7 +4,7 @@ West Anhui University
 
 **Calibrated multiview RGB-D reconstruction with neural surface completion for live-weight estimation of unrestrained geese**
 
-[Demo](# Goose - demo) · [Results](#results) · [Methods](#methods) · [Reproduce the analysis](#reproduce-the-analysis) · [Run individual stages](#run-individual-stages) · [Data and citation](#data-and-citation)
+[Demo](#demo) · [Results](#results) · [Methods](#methods) · [Reproduce the analysis](#reproduce-the-analysis) · [Run individual stages](#run-individual-stages) · [Data and citation](#data-and-citation)
 
 ![One walking goose shown as a fused color point cloud, a completed surface and a section through nested volume cores.](assets/goose3d.png)
 
